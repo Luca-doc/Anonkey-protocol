@@ -11,9 +11,9 @@ By downloading, installing, copying, modifying, or using the Software, the Licen
 
 ARTICLE 1: GRANT OF RIGHTS, SOURCE CODE AVAILABILITY, AND COPYLEFT
 1.1 Freedom to Run and Study: The Licensor grants the Licensee a worldwide, non-exclusive, royalty-free, non-transferable license to execute the Software and study its source code.
-1.2 Mandatory Source Code Disclosure: Any distribution of the Software, whether in original or modified form, must include the complete, human-readable, and unobfuscated source code, or provide free, unrestricted, and public access to it. Distributing closed-source binaries is strictly prohibited.
+1.2 Mandatory Source Code Disclosure: Any distribution of the Software, whether in original or modified form, must include the complete, human-readable, and unobfuscated source code, or provide free and public access to it. Distributing closed-source binaries is strictly prohibited.
 1.3 Conditional Freedom to Modify (Strong Copyleft): The Licensee is permitted to modify the Software and create derivative works solely on the condition that:
-    (a) All modifications strictly preserve the decentralized, local-first, or Peer-to-Peer architecture required under Article 5;
+    (a) All modifications strictly preserve the decentralized, local-first, or Peer-to-Peer architecture described in the Preamble;
     (b) The resulting derivative work is licensed in its entirety under this exact same License without additional restrictions; and
     (c) Prominent notices are added to modified files stating the changes made without introducing identifying metadata.
 1.4 Distribution: Exact copies or compliant derivative works may be redistributed provided that every copy is accompanied by the full, unmodified text of this License and retains all original copyright notices.
