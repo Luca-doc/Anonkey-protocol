@@ -1,0 +1,42 @@
+ETHICAL CYPHERPUNK SOFTWARE LICENSE (ECSL)
+
+Copyright © 2026 Luca-doc. All rights reserved.
+
+PREAMBLE
+This International Public License ("License") governs the use, reproduction, modification, and distribution of the Software, defined as the source code, compiled binaries, documentation, and any related digital files provided by the Licensor.
+
+In accordance with the principle of technological neutrality, the Software is created as a neutral intellectual work. However, recognizing the risks associated with Dual-Use technologies, the Licensor establishes strict architectural, ethical, and economic boundaries. The purpose of this License is to guarantee free, non-profit sharing of local-first and peer-to-peer software while strictly prohibiting commercial exploitation, centralized control, military applications, state surveillance, and metadata tracking.
+
+By downloading, installing, copying, modifying, or using the Software, the Licensee unconditionally accepts and agrees to be bound by all terms and conditions of this License.
+
+ARTICLE 1: GRANT OF RIGHTS, SOURCE CODE AVAILABILITY, AND COPYLEFT
+1.1 Freedom to Run and Study: The Licensor grants the Licensee a worldwide, non-exclusive, royalty-free, non-transferable license to execute the Software and study its source code.
+1.2 Mandatory Source Code Disclosure: Any distribution of the Software, whether in original or modified form, must include the complete, human-readable, and unobfuscated source code, or provide free, unrestricted, and public access to it. Distributing closed-source binaries is strictly prohibited.
+1.3 Conditional Freedom to Modify (Strong Copyleft): The Licensee is permitted to modify the Software and create derivative works solely on the condition that:
+    (a) All modifications strictly preserve the decentralized, local-first, or Peer-to-Peer architecture required under Article 5;
+    (b) The resulting derivative work is licensed in its entirety under this exact same License without additional restrictions; and
+    (c) Prominent notices are added to modified files stating the changes made without introducing identifying metadata.
+1.4 Distribution: Exact copies or compliant derivative works may be redistributed provided that every copy is accompanied by the full, unmodified text of this License and retains all original copyright notices.
+
+ARTICLE 2: STRICT PROHIBITION OF COMMERCIAL EXPLOITATION AND PROFIT
+Pursuant to international copyright treaties, including the Berne Convention for the Protection of Literary and Artistic Works, the TRIPS Agreement, and the WIPO Copyright Treaty (WCT), the Software is protected against any form of monetization.
+2.1 Zero-Profit Mandate: It is strictly prohibited for any individual or entity to sell, rent, lease, sublicense, or otherwise exploit the Software for direct or indirect financial gain, commercial advantage, advertising revenue, paid subscriptions, or fundraising/donation campaigns tied to the distribution or operation of the Software.
+2.2 Permitted Scope of Use: Use of the Software is permitted exclusively for personal, amateur, educational, journalistic, or independent non-profit research purposes.
+
+ARTICLE 3: ETHICAL AND HUMANITARIAN USE RESTRICTIONS
+The grant of rights under this License is strictly conditional upon ongoing compliance with the following prohibitions, aligned with international export control frameworks (including the Wassenaar Arrangement) and international law:
+3.1 Prohibition of Military and Warfare Applications: The Software shall not be used, integrated, or deployed by armed forces, defense ministries, intelligence agencies, or private military contractors, nor in the development, testing, or operation of weapons, autonomous weapon systems (LAWS), combat drones, or offensive/defensive cyber-warfare infrastructure.
+3.2 Prohibition of Human Rights Violations: The Software shall not be used, directly or indirectly, in any activity that violates the Universal Declaration of Human Rights (UDHR), the Geneva Conventions of 1949, or the Rome Statute of the International Criminal Court (including war crimes, crimes against humanity, and genocide).
+3.3 Prohibition of Mass Surveillance: Governmental bodies, public administrations, and law enforcement agencies are strictly prohibited from using or adapting the Software for mass surveillance, extrajudicial interception, non-consensual biometric tracking, or citizen profiling.
+
+ARTICLE 4: AUTOMATIC TERMINATION
+4.1 Breach of Conditions: Any failure to comply with the terms of this License—including any attempt to monetize the Software or violate Article 3—shall result in the immediate and automatic termination of all rights granted under this License. Upon termination, the Licensee must immediately cease all use, reproduction, and distribution of the Software.
+
+ARTICLE 5: DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY
+5.1 "AS IS" Disclaimer: TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+5.2 Limitation of Liability: TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+5.3 Indemnification for Unlawful Use: The Licensee assumes sole and exclusive personal responsibility for ensuring that their use of the Software complies with applicable laws and the terms of this License, and agrees to indemnify and hold harmless the Licensor from any civil claims, damages, or liabilities arising from the Licensee's misuse or breach of this License.
+
+ARTICLE 6: SEVERABILITY AND GOVERNING PRINCIPLES
+6.1 Severability: If any provision, restriction, or clause of this License is held to be invalid, illegal, or unenforceable by a court of competent jurisdiction, such invalidity shall not affect the validity or enforceability of the remaining provisions, which shall remain in full force and effect.
+6.2 Reservation of Rights: All rights not expressly granted under this License are strictly reserved by the Licensor.
