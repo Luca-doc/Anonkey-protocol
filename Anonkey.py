@@ -1,6 +1,3 @@
------BEGIN PGP SIGNED MESSAGE-----
-Hash: SHA512
-
 import argparse, base64, hashlib, hmac, secrets, struct, sys
 from getpass import getpass
 from pathlib import Path
@@ -213,13 +210,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
------BEGIN PGP SIGNATURE-----
-
-wrsEARYKAG0FgmsQiksJEGk+RdxQv29tRRQAAAAAABwAIHNhbHRAbm90YXRp
-b25zLm9wZW5wZ3Bqcy5vcmdidNl+50E+v/O2iHc21RXERiVNZ77YpTkVGLFJ
-d6CndxYhBKvM1XApJFO5swRoPGk+RdxQv29tAAD2WwEA1sPl8Q9VUxi1qviq
-uGjW2g8LtDCSAM50br7xhWCifoEA/0CAvjPaYBz9o9Rs/J3nTjHSubNOjrFi
-GYwlLHCzhFML
-=LW2Y
------END PGP SIGNATURE-----
